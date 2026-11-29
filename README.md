@@ -1,16 +1,14 @@
-## Hi there 👋
+👋 About me
 
-<!--
-**PatrickYoung03/PatrickYoung03** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build software end to end, but my heart is in the backend. I like designing clean, fast, boring-in-the-best-way APIs in Go, and then wrapping them in a React + TypeScript frontend that doesn't make users cry.
 
-Here are some ideas to get you started:
+Right now I'm deliberately levelling up in system design: how things scale, fail, and recover.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🤖 AI, used properly
+
+I treat AI as a power tool, not a magic wand.
+
+- Building AI-assisted workflows into everyday engineering
+- Using LLMs for scaffolding, refactors, tests and rubber-ducking
+- Exploring agents and tool use to automate the boring stuff
+- Always reviewing the output. Trust, but go test.
